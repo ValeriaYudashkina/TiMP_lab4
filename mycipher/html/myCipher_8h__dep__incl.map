@@ -1,0 +1,5 @@
+<map id="src/myCipher.h" name="src/myCipher.h">
+<area shape="rect" id="node1" title="Заголовочный файл для модуля шифрования методом маршрутной перестановки" alt="" coords="71,5,189,32"/>
+<area shape="rect" id="node2" href="$main_8cpp.html" title="Главный модуль для тестирования шифрования методом маршрутной перестановки" alt="" coords="5,80,111,107"/>
+<area shape="rect" id="node3" href="$myCipher_8cpp.html" title="Реализация методов класса myCipher для шифрования методом маршрутной перестановки" alt="" coords="135,80,269,107"/>
+</map>

@@ -1,0 +1,291 @@
+\hypertarget{classmyCipher}{}\doxysection{Класс my\+Cipher}
+\label{classmyCipher}\index{myCipher@{myCipher}}
+
+
+Класс, реализующий шифрование методом маршрутной перестановки  
+
+
+
+
+{\ttfamily \#include $<$my\+Cipher.\+h$>$}
+
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classmyCipher_a0b1ef67f333b0a934bf0324b31554a06}{my\+Cipher}} ()=delete
+\begin{DoxyCompactList}\small\item\em Запрет конструктора без параметров \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classmyCipher_a932d6e76c9e195f6a809d7018eeebc9c}{my\+Cipher}} (const int \mbox{\hyperlink{classmyCipher_ad4185f629e67a6ed3a38311bd5e89d5f}{key}})
+\begin{DoxyCompactList}\small\item\em Конструктор с установкой ключа \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classmyCipher_aa473e30ca6e6a4cb77cc8d264e855768}{encrypt}} (const std\+::wstring \&open\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Зашифровывает открытый текст \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classmyCipher_ad40f014489480e88c46888da3462516f}{decrypt}} (const std\+::wstring \&cipher\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Расшифровывает текст \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classmyCipher_a0ad006bac8b47bbd602631e8573f7b09}{valid\+Open\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Проверяет и возвращает валидный открытый текст \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classmyCipher_a62557b7b8d33d592d892eb6524289f5c}{valid\+Cipher\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Проверяет и возвращает валидный зашифрованный текст \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classmyCipher_aaa38472155d2fdac23af6e3d4d9fd6d2}{is\+Valid\+Key}} (int k)
+\begin{DoxyCompactList}\small\item\em Проверяет валидность ключа \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classmyCipher_a11ec0cee53639dbc91968de010b620cc}{is\+Valid\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Проверяет валидность открытого текста \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classmyCipher_a2fa2ebff88b43d2f6ee9756167f969a4}{is\+Valid\+Cipher\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Проверяет валидность зашифрованного текста \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classmyCipher_ad4185f629e67a6ed3a38311bd5e89d5f}{key}}
+\begin{DoxyCompactList}\small\item\em Ключ -\/ количество столбцов таблицы \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс, реализующий шифрование методом маршрутной перестановки 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classmyCipher_a0b1ef67f333b0a934bf0324b31554a06}\label{classmyCipher_a0b1ef67f333b0a934bf0324b31554a06}} 
+\index{myCipher@{myCipher}!myCipher@{myCipher}}
+\index{myCipher@{myCipher}!myCipher@{myCipher}}
+\doxysubsubsection{\texorpdfstring{myCipher()}{myCipher()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily my\+Cipher\+::my\+Cipher (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+
+
+Запрет конструктора без параметров 
+
+\mbox{\Hypertarget{classmyCipher_a932d6e76c9e195f6a809d7018eeebc9c}\label{classmyCipher_a932d6e76c9e195f6a809d7018eeebc9c}} 
+\index{myCipher@{myCipher}!myCipher@{myCipher}}
+\index{myCipher@{myCipher}!myCipher@{myCipher}}
+\doxysubsubsection{\texorpdfstring{myCipher()}{myCipher()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily my\+Cipher\+::my\+Cipher (\begin{DoxyParamCaption}\item[{const int}]{k }\end{DoxyParamCaption})}
+
+
+
+Конструктор с установкой ключа 
+
+Конструктор класса \mbox{\hyperlink{classmyCipher}{my\+Cipher}}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em k} & Ключ -\/ количество столбцов. Должен быть больше нуля \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & Если ключ не валиден\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em k} & -\/ количество столбцов \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classmyCipher_ad40f014489480e88c46888da3462516f}\label{classmyCipher_ad40f014489480e88c46888da3462516f}} 
+\index{myCipher@{myCipher}!decrypt@{decrypt}}
+\index{decrypt@{decrypt}!myCipher@{myCipher}}
+\doxysubsubsection{\texorpdfstring{decrypt()}{decrypt()}}
+{\footnotesize\ttfamily std\+::wstring my\+Cipher\+::decrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{cipher\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Расшифровывает текст 
+
+Расшифровывает текст методом маршрутной перестановки
+
+
+\begin{DoxyParams}{Аргументы}
+{\em cipher\+\_\+text} & Текст для расшифрования \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & Если текст пуст или содержит недопустимые символы\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em cipher\+\_\+text} & Зашифрованный текст для расшифрования \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classmyCipher_aa473e30ca6e6a4cb77cc8d264e855768}\label{classmyCipher_aa473e30ca6e6a4cb77cc8d264e855768}} 
+\index{myCipher@{myCipher}!encrypt@{encrypt}}
+\index{encrypt@{encrypt}!myCipher@{myCipher}}
+\doxysubsubsection{\texorpdfstring{encrypt()}{encrypt()}}
+{\footnotesize\ttfamily std\+::wstring my\+Cipher\+::encrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{open\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Зашифровывает открытый текст 
+
+Зашифровывает открытый текст методом маршрутной перестановки
+
+
+\begin{DoxyParams}{Аргументы}
+{\em open\+\_\+text} & Текст для зашифрования \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & Если текст пуст или содержит недопустимые символы\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em open\+\_\+text} & Текст для зашифрования \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classmyCipher_a2fa2ebff88b43d2f6ee9756167f969a4}\label{classmyCipher_a2fa2ebff88b43d2f6ee9756167f969a4}} 
+\index{myCipher@{myCipher}!isValidCipherText@{isValidCipherText}}
+\index{isValidCipherText@{isValidCipherText}!myCipher@{myCipher}}
+\doxysubsubsection{\texorpdfstring{isValidCipherText()}{isValidCipherText()}}
+{\footnotesize\ttfamily bool my\+Cipher\+::is\+Valid\+Cipher\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Проверяет валидность зашифрованного текста 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Зашифрованный текст для проверки \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true Если текст валиден 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & Если текст пустой или содержит недопустимые символы\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Зашифрованный текст для проверки \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true Если текст валиден 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classmyCipher_aaa38472155d2fdac23af6e3d4d9fd6d2}\label{classmyCipher_aaa38472155d2fdac23af6e3d4d9fd6d2}} 
+\index{myCipher@{myCipher}!isValidKey@{isValidKey}}
+\index{isValidKey@{isValidKey}!myCipher@{myCipher}}
+\doxysubsubsection{\texorpdfstring{isValidKey()}{isValidKey()}}
+{\footnotesize\ttfamily bool my\+Cipher\+::is\+Valid\+Key (\begin{DoxyParamCaption}\item[{int}]{k }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Проверяет валидность ключа 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em k} & Ключ для проверки \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true Если ключ валиден 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classmyCipher_a11ec0cee53639dbc91968de010b620cc}\label{classmyCipher_a11ec0cee53639dbc91968de010b620cc}} 
+\index{myCipher@{myCipher}!isValidText@{isValidText}}
+\index{isValidText@{isValidText}!myCipher@{myCipher}}
+\doxysubsubsection{\texorpdfstring{isValidText()}{isValidText()}}
+{\footnotesize\ttfamily bool my\+Cipher\+::is\+Valid\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Проверяет валидность открытого текста 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Текст для проверки \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true Если текст валиден 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & Если текст пустой или содержит недопустимые символы\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Текст для проверки \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true Если текст валиден 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classmyCipher_a62557b7b8d33d592d892eb6524289f5c}\label{classmyCipher_a62557b7b8d33d592d892eb6524289f5c}} 
+\index{myCipher@{myCipher}!validCipherText@{validCipherText}}
+\index{validCipherText@{validCipherText}!myCipher@{myCipher}}
+\doxysubsubsection{\texorpdfstring{validCipherText()}{validCipherText()}}
+{\footnotesize\ttfamily std\+::wstring my\+Cipher\+::valid\+Cipher\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})}
+
+
+
+Проверяет и возвращает валидный зашифрованный текст 
+
+Проверяет валидный зашифрованный текст
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Зашифрованный текст для проверки \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидный зашифрованный текст 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classmyCipher_a0ad006bac8b47bbd602631e8573f7b09}\label{classmyCipher_a0ad006bac8b47bbd602631e8573f7b09}} 
+\index{myCipher@{myCipher}!validOpenText@{validOpenText}}
+\index{validOpenText@{validOpenText}!myCipher@{myCipher}}
+\doxysubsubsection{\texorpdfstring{validOpenText()}{validOpenText()}}
+{\footnotesize\ttfamily std\+::wstring my\+Cipher\+::valid\+Open\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})}
+
+
+
+Проверяет и возвращает валидный открытый текст 
+
+Проверяет валидный открытый текст
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Текст для проверки \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидный открытый текст 
+\end{DoxyReturn}
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classmyCipher_ad4185f629e67a6ed3a38311bd5e89d5f}\label{classmyCipher_ad4185f629e67a6ed3a38311bd5e89d5f}} 
+\index{myCipher@{myCipher}!key@{key}}
+\index{key@{key}!myCipher@{myCipher}}
+\doxysubsubsection{\texorpdfstring{key}{key}}
+{\footnotesize\ttfamily int my\+Cipher\+::key\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Ключ -\/ количество столбцов таблицы 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+src/\mbox{\hyperlink{myCipher_8h}{my\+Cipher.\+h}}\item 
+src/\mbox{\hyperlink{myCipher_8cpp}{my\+Cipher.\+cpp}}\end{DoxyCompactItemize}
